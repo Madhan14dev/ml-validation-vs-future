@@ -3,7 +3,7 @@
 #   .venv\Scripts\python -m tabeval data
 PYTHON ?= python
 
-.PHONY: data dictionary splits explore all test
+.PHONY: data dictionary splits explore results all test
 
 data:
 	$(PYTHON) -m tabeval data
@@ -17,7 +17,10 @@ splits: data
 explore: data
 	$(PYTHON) -m tabeval explore
 
-all: dictionary splits explore
+results: data
+	$(PYTHON) -m tabeval results
+
+all: dictionary splits explore results
 
 test:
 	$(PYTHON) -m pytest

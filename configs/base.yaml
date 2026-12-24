@@ -17,3 +17,7 @@ splits:
   # Date-ordered rows are cut into this many equal blocks. Window k trains on
   # blocks 1..k, validates on block k+1 and tests on block k+2.
   rolling_blocks: 8
+
+evaluation:
+  # Bootstrap resamples for 95% intervals on headline results (rolling windows report points only).
+  n_boot: 1000

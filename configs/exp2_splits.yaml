@@ -1,0 +1,5 @@
+# Experiment 2: random split against future split. Prediction: the random split hides a severe failure.
+splits: [random, future]
+models: [constant, logreg, boosting]
+feature_sets:
+  all: {}

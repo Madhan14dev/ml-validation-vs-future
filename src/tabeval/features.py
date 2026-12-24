@@ -12,7 +12,7 @@ import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from tabeval.schema import LEAKY_COLUMNS, TARGET, Group, Kind, columns_in
+from tabeval.schema import FEATURES, LEAKY_COLUMNS, TARGET, Group, Kind, columns_in
 from tabeval.splits import Split
 
 
@@ -36,13 +36,18 @@ class FeatureSet:
 def select_features(
     groups: set[Group] | None = None,
     drop_groups: set[Group] | None = None,
+    drop_columns: set[str] | None = None,
     include_duration: bool = False,
 ) -> FeatureSet:
-    """Choose columns by group. Leaky columns are dropped unless include_duration is True."""
+    """Choose columns by group, then drop single columns. Leaky columns need include_duration=True."""
     drop = set(drop_groups or ())
     if not include_duration:
         drop.add(Group.LEAKY)
-    cols = [c for c in columns_in(groups) if c.group not in drop]
+    drop_columns = set(drop_columns or ())
+    unknown = drop_columns - {c.name for c in FEATURES}
+    if unknown:
+        raise ValueError(f"unknown columns to drop: {sorted(unknown)}")
+    cols = [c for c in columns_in(groups) if c.group not in drop and c.name not in drop_columns]
 
     def by_kind(kind: Kind) -> tuple[str, ...]:
         return tuple(c.name for c in cols if c.kind is kind)

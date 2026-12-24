@@ -1,0 +1,6 @@
+# Experiment 1: train with and without call duration. Prediction: leakage inflates every model.
+split: random
+models: [constant, logreg, boosting]
+feature_sets:
+  without_duration: {}
+  with_duration: {include_duration: true}

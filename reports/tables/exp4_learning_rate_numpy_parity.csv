@@ -1,0 +1,2 @@
+C,numpy_steps,numpy_converged,max_abs_probability_difference,max_abs_coefficient_difference
+0.01,13933,True,5.524418612068427e-05,0.00020564907604408988

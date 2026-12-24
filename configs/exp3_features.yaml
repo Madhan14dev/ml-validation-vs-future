@@ -1,0 +1,10 @@
+# Experiment 3: remove economic features, then month. Run on the future split (with intervals)
+# and the six rolling windows (points only). Prediction: some of the failure comes from inputs
+# outside the training range.
+splits: [future]
+rolling: true
+models: [constant, logreg, boosting]
+feature_sets:
+  all: {}
+  no_economic: {drop_groups: [economic]}
+  no_economic_no_month: {drop_groups: [economic], drop_columns: [month]}

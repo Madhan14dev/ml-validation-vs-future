@@ -36,6 +36,7 @@ class BaseConfig:
     seed: int
     data: DataConfig
     splits: SplitConfig
+    n_boot: int
 
 
 def load_yaml(name: str) -> dict[str, Any]:
@@ -62,4 +63,5 @@ def load_base_config() -> BaseConfig:
             fractions=tuple(float(f) for f in splits["fractions"]),
             rolling_blocks=int(splits["rolling_blocks"]),
         ),
+        n_boot=int(raw["evaluation"]["n_boot"]),
     )

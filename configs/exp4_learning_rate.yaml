@@ -1,0 +1,9 @@
+# Experiment 4: vary the learning rate of the NumPy model. Prediction: too low is slow, too high diverges.
+split: random
+C: 1.0
+steps: 1000                   # fixed step budget for every learning rate
+# Multiples of the safe step 1/L (L = upper bound on the gradient's Lipschitz constant).
+multipliers: [0.1, 0.3, 1.0, 3.0, 10.0, 30.0]
+# One-off check that the NumPy model matches scikit-learn on the real training rows.
+# C = 0.01 is used because plain gradient descent converges there in reasonable time.
+parity: {C: 0.01, max_iter: 30000, tol: 1.0e-6}

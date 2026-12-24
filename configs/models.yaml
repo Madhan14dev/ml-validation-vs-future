@@ -1,0 +1,15 @@
+# Tuning grids. Every setting is fitted on training rows and the one with the best validation
+# average precision is kept; test rows are scored once, with that model only.
+constant:
+  grid: {}
+
+logreg:
+  grid:
+    C: [0.0001, 0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
+
+boosting:
+  grid:
+    learning_rate: [0.05, 0.1]
+    max_iter: [100, 300]
+    max_leaf_nodes: [15, 31]
+    min_samples_leaf: [20]

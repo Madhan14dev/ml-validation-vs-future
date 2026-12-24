@@ -1,0 +1,4 @@
+# Training and validation average precision as training rows grow. Each size is tuned on validation.
+split: random
+models: [logreg, boosting]
+train_rows: [500, 1000, 2500, 5000, 10000]   # the full training set is always added
