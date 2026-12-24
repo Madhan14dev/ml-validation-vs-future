@@ -1,0 +1,6 @@
+# Experiment 6, descriptive part (V0.1): cluster customers with k-means and view them with PCA.
+# The "add the cluster as a feature" test needs classifiers and comes later.
+split: random              # clusters are fitted on this split's training rows only
+feature_groups: [client]   # who the customer is; history features dominated distances (k=2: contacted before or not)
+k_values: [2, 3, 4, 5, 6, 7, 8]
+silhouette_sample: 5000    # silhouette is O(n^2), so k is chosen on a sample of training rows

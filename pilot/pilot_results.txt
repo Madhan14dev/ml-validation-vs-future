@@ -1,0 +1,54 @@
+random clean n 24712 8238 8238 rates 0.113 0.113
+random  clean   prior        base=0.113 AP=0.1126 ROC=0.5000 LL=0.3520 Brier=0.1000 meanp=0.113 cap20=0.176 prec20=0.099
+random  clean   logreg       base=0.113 AP=0.4447 ROC=0.7930 LL=0.2787 Brier=0.0792 meanp=0.114 cap20=0.628 prec20=0.354
+random  clean   hgb          base=0.113 AP=0.4690 ROC=0.8024 LL=0.2715 Brier=0.0769 meanp=0.114 cap20=0.644 prec20=0.363
+random  clean   mlp      0/e16 base=0.113 AP=0.4504 ROC=0.7892 LL=0.2771 Brier=0.0784 meanp=0.114 cap20=0.633 prec20=0.356
+random  clean   mlp      1/e18 base=0.113 AP=0.4559 ROC=0.7941 LL=0.2762 Brier=0.0783 meanp=0.114 cap20=0.629 prec20=0.355
+random  clean   mlp      2/e11 base=0.113 AP=0.4556 ROC=0.7993 LL=0.2753 Brier=0.0782 meanp=0.116 cap20=0.640 prec20=0.361
+random  clean   mlp      3/e9 base=0.113 AP=0.4484 ROC=0.7909 LL=0.2783 Brier=0.0790 meanp=0.112 cap20=0.624 prec20=0.352
+random  clean   mlp      4/e20 base=0.113 AP=0.4510 ROC=0.7896 LL=0.2767 Brier=0.0783 meanp=0.115 cap20=0.630 prec20=0.355
+random leaky n 24712 8238 8238 rates 0.113 0.113
+random  leaky   prior        base=0.113 AP=0.1126 ROC=0.5000 LL=0.3520 Brier=0.1000 meanp=0.113 cap20=0.176 prec20=0.099
+random  leaky   logreg       base=0.113 AP=0.5925 ROC=0.9340 LL=0.2101 Brier=0.0636 meanp=0.113 cap20=0.820 prec20=0.462
+random  leaky   hgb          base=0.113 AP=0.6681 ROC=0.9504 LL=0.1709 Brier=0.0552 meanp=0.114 cap20=0.886 prec20=0.499
+random  leaky   mlp      0/e16 base=0.113 AP=0.6390 ROC=0.9424 LL=0.1816 Brier=0.0585 meanp=0.112 cap20=0.858 prec20=0.483
+random  leaky   mlp      1/e16 base=0.113 AP=0.6447 ROC=0.9443 LL=0.1797 Brier=0.0580 meanp=0.107 cap20=0.858 prec20=0.483
+random  leaky   mlp      2/e11 base=0.113 AP=0.6375 ROC=0.9427 LL=0.1814 Brier=0.0586 meanp=0.109 cap20=0.863 prec20=0.486
+random  leaky   mlp      3/e19 base=0.113 AP=0.6416 ROC=0.9428 LL=0.1822 Brier=0.0586 meanp=0.111 cap20=0.857 prec20=0.483
+random  leaky   mlp      4/e21 base=0.113 AP=0.6451 ROC=0.9435 LL=0.1798 Brier=0.0579 meanp=0.110 cap20=0.869 prec20=0.489
+random nomacro n 24712 8238 8238 rates 0.113 0.113
+random  nomacro prior        base=0.113 AP=0.1126 ROC=0.5000 LL=0.3520 Brier=0.1000 meanp=0.113 cap20=0.176 prec20=0.099
+random  nomacro logreg       base=0.113 AP=0.3941 ROC=0.7650 LL=0.2948 Brier=0.0839 meanp=0.115 cap20=0.562 prec20=0.317
+random  nomacro hgb          base=0.113 AP=0.4104 ROC=0.7786 LL=0.2870 Brier=0.0817 meanp=0.114 cap20=0.571 prec20=0.322
+random  nomacro mlp      0/e25 base=0.113 AP=0.4102 ROC=0.7692 LL=0.2894 Brier=0.0820 meanp=0.118 cap20=0.568 prec20=0.320
+random  nomacro mlp      1/e16 base=0.113 AP=0.4154 ROC=0.7729 LL=0.2880 Brier=0.0817 meanp=0.116 cap20=0.573 prec20=0.323
+random  nomacro mlp      2/e18 base=0.113 AP=0.4124 ROC=0.7730 LL=0.2886 Brier=0.0819 meanp=0.111 cap20=0.578 prec20=0.325
+random  nomacro mlp      3/e22 base=0.113 AP=0.4080 ROC=0.7746 LL=0.2886 Brier=0.0821 meanp=0.115 cap20=0.574 prec20=0.324
+random  nomacro mlp      4/e23 base=0.113 AP=0.4053 ROC=0.7709 LL=0.2896 Brier=0.0823 meanp=0.114 cap20=0.569 prec20=0.321
+temporal clean n 24712 8238 8238 rates 0.048 0.111
+temporalclean   prior        base=0.308 AP=0.3083 ROC=0.5000 LL=0.9699 Brier=0.2810 meanp=0.048 cap20=0.052 prec20=0.080
+temporalclean   logreg       base=0.308 AP=0.3539 ROC=0.4757 LL=3.0477 Brier=0.3080 meanp=0.000 cap20=0.286 prec20=0.441
+temporalclean   hgb          base=0.308 AP=0.3114 ROC=0.4681 LL=0.9772 Brier=0.2741 meanp=0.075 cap20=0.190 prec20=0.293
+temporalclean   mlp      0/e2 base=0.308 AP=0.2131 ROC=0.2776 LL=3.1366 Brier=0.3082 meanp=0.000 cap20=0.085 prec20=0.132
+temporalclean   mlp      1/e1 base=0.308 AP=0.2250 ROC=0.3096 LL=3.4292 Brier=0.3083 meanp=0.000 cap20=0.109 prec20=0.169
+temporalclean   mlp      2/e1 base=0.308 AP=0.2497 ROC=0.3487 LL=3.1867 Brier=0.3082 meanp=0.000 cap20=0.121 prec20=0.186
+temporalclean   mlp      3/e2 base=0.308 AP=0.3280 ROC=0.4405 LL=2.5082 Brier=0.3079 meanp=0.001 cap20=0.224 prec20=0.345
+temporalclean   mlp      4/e1 base=0.308 AP=0.2480 ROC=0.3386 LL=2.8881 Brier=0.3077 meanp=0.001 cap20=0.148 prec20=0.228
+temporal leaky n 24712 8238 8238 rates 0.048 0.111
+temporalleaky   prior        base=0.308 AP=0.3083 ROC=0.5000 LL=0.9699 Brier=0.2810 meanp=0.048 cap20=0.052 prec20=0.080
+temporalleaky   logreg       base=0.308 AP=0.4210 ROC=0.5533 LL=3.6118 Brier=0.3083 meanp=0.001 cap20=0.318 prec20=0.490
+temporalleaky   hgb          base=0.308 AP=0.5220 ROC=0.7144 LL=1.2148 Brier=0.2613 meanp=0.053 cap20=0.371 prec20=0.572
+temporalleaky   mlp      0/e1 base=0.308 AP=0.3604 ROC=0.4988 LL=2.6630 Brier=0.3081 meanp=0.000 cap20=0.257 prec20=0.397
+temporalleaky   mlp      1/e1 base=0.308 AP=0.2717 ROC=0.3704 LL=3.8128 Brier=0.3083 meanp=0.000 cap20=0.160 prec20=0.247
+temporalleaky   mlp      2/e2 base=0.308 AP=0.4620 ROC=0.5959 LL=2.6987 Brier=0.3076 meanp=0.001 cap20=0.365 prec20=0.563
+temporalleaky   mlp      3/e2 base=0.308 AP=0.5221 ROC=0.6580 LL=2.4326 Brier=0.2944 meanp=0.011 cap20=0.416 prec20=0.642
+temporalleaky   mlp      4/e1 base=0.308 AP=0.3837 ROC=0.4922 LL=2.1831 Brier=0.3050 meanp=0.004 cap20=0.272 prec20=0.420
+temporal nomacro n 24712 8238 8238 rates 0.048 0.111
+temporalnomacro prior        base=0.308 AP=0.3083 ROC=0.5000 LL=0.9699 Brier=0.2810 meanp=0.048 cap20=0.052 prec20=0.080
+temporalnomacro logreg       base=0.308 AP=0.4622 ROC=0.6559 LL=0.9122 Brier=0.2545 meanp=0.123 cap20=0.338 prec20=0.522
+temporalnomacro hgb          base=0.308 AP=0.3846 ROC=0.6043 LL=0.8906 Brier=0.2675 meanp=0.093 cap20=0.266 prec20=0.410
+temporalnomacro mlp      0/e16 base=0.308 AP=0.4912 ROC=0.6518 LL=0.9899 Brier=0.2599 meanp=0.065 cap20=0.362 prec20=0.558
+temporalnomacro mlp      1/e11 base=0.308 AP=0.4524 ROC=0.6646 LL=0.9390 Brier=0.2595 meanp=0.071 cap20=0.348 prec20=0.537
+temporalnomacro mlp      2/e8 base=0.308 AP=0.5024 ROC=0.6823 LL=0.7609 Brier=0.2304 meanp=0.118 cap20=0.380 prec20=0.585
+temporalnomacro mlp      3/e11 base=0.308 AP=0.4453 ROC=0.6502 LL=0.8694 Brier=0.2550 meanp=0.083 cap20=0.338 prec20=0.521
+temporalnomacro mlp      4/e16 base=0.308 AP=0.5243 ROC=0.6997 LL=0.8380 Brier=0.2428 meanp=0.085 cap20=0.372 prec20=0.573

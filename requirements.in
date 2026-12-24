@@ -1,0 +1,9 @@
+# Top-level dependencies. Pin exact versions in requirements.txt with:
+#   python -m pip install -r requirements.in && python -m pip freeze --exclude-editable > requirements.txt
+# PyTorch is added at V0.4, when the network is built.
+numpy
+pandas
+scikit-learn
+matplotlib
+pyyaml
+pytest

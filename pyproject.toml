@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabeval"
+version = "0.1.0"
+description = "Does a model that looks good in validation still work on future customers?"
+requires-python = ">=3.11,<3.12"
+readme = "README.md"
+
+[project.scripts]
+tabeval = "tabeval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

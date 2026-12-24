@@ -1,0 +1,7 @@
+all             logreg  [0.5, 0.361, 0.331, 0.665, 0.704, 0.625] mean 0.531
+all             hgb     [0.53, 0.386, 0.535, 0.604, 0.604, 0.625] mean 0.547
+nomacro         logreg  [0.52, 0.371, 0.591, 0.674, 0.663, 0.633] mean 0.575
+nomacro         hgb     [0.504, 0.375, 0.355, 0.679, 0.598, 0.656] mean 0.528
+nomacro,nomonth logreg  [0.511, 0.373, 0.578, 0.61, 0.638, 0.672] mean 0.564
+nomacro,nomonth hgb     [0.491, 0.377, 0.547, 0.589, 0.623, 0.653] mean 0.547
+rates [np.float64(0.062), np.float64(0.055), np.float64(0.101), np.float64(0.12), np.float64(0.157), np.float64(0.459)]
